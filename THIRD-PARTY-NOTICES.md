@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-Canopy is copyright © 2025-2026 William W. (FolksyPizza) and is licensed under the Canopy User License
+Canopy is copyright © 2025-2027 William W. (FolksyPizza) and is licensed under the Canopy User License
 (`USER-LICENSE.md`). Each Canopy release also includes the open source software listed below, which is licensed to
 you under its own terms and not under the Canopy User License. Nothing in the Canopy User License restricts or limits
 any right you have under these licenses.
